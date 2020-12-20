@@ -1,6 +1,6 @@
 Thank you for joining the pre-alpha trial of Seshat, a team metrics app. 
-The main focus of this tool is to help us coach teams by looking at real data and discuss it instead of only talking about perceptions.
 
+The main focus of this tool is to help us coach teams by looking at real data and discuss it instead of only talking about perceptions.
 
 Please bear in mind that this is still work in progress and several things could be failing, wrong, crashing etc. The metrics being extracted should be correct but this still needs to be validated.
 
@@ -27,3 +27,13 @@ Besides reaching out to me, please use also the issues page [https://github.com/
 
 After using the application, please provide also feedback in the following google form:
 [https://forms.gle/4TNo532edjmisVFr7](https://forms.gle/4TNo532edjmisVFr7)
+
+# Known Issues
+## Trendline in Lead Time (Main Dashboard)
+The label for the trendline in the Lead Time for some reason is not showing the values
+
+## Firefox layout
+The layout in Firefox is kind of weird. This is probably due to some problem in dash
+
+## Blank charts
+If there isn't any valid data for a chat it appears as blank
