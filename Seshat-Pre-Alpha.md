@@ -1,6 +1,11 @@
-Thank you for joining the pre-alpha trial of Seshat, a team metrics app.
-
+Thank you for joining the pre-alpha trial of Seshat, a team metrics app. 
 The main focus of this tool is to help us coach teams by looking at real data and discuss it instead of only talking about perceptions.
+
+
+Please bear in mind that this is still work in progress and several things could be failing, wrong, crashing etc. The metrics being extracted should be correct but this still needs to be validated.
+
+It also assumes that the cards/issues are only going forward in the flow.  I.e. people are not moving back cards (if they are then probably this would be a good time to start talking with your teams to understand why this is happening)
+
 
 # Installation
 
@@ -8,7 +13,7 @@ To be able to use the tool you will need to have:
 * Python 3.8+
 * Linux or OSX. Windows not working for now (unless you have wsl/wsl2 installed)
 
-To install it please go the github link bellow and follow the readme instructions:
+To install it please go to the following github address and follow the readme instructions:
 [https://github.com/goncalovalverde/seshat](https://github.com/goncalovalverde/seshat)
 
 If you need help setting it up, feel free to reach out to me in Linkedin or by mail to goncalo.valverde@gmail.com (you can also add me in hangouts)
