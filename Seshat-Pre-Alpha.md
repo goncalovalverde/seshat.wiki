@@ -19,6 +19,7 @@ To install it please go to the following github address and follow the readme in
 If you need help setting it up, feel free to reach out to me in Linkedin or by mail to goncalo.valverde@gmail.com (you can also add me in hangouts)
 
 # Feedback
+Besides generic feedback I would also like to know from you if the data being extracted is correct or to know if any error occurred
 ## Issues, Feature requests etc
 
 Besides reaching out to me, please use also the issues page [https://github.com/goncalovalverde/seshat/issues](https://github.com/goncalovalverde/seshat/issues)
