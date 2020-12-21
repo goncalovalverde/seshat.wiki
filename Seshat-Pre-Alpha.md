@@ -11,9 +11,10 @@ It also assumes that the cards/issues are only going forward in the flow.  I.e. 
 
 To be able to use the tool you will need to have:
 * Python 3.8+
-* Linux or OSX. Windows not working for now (unless you have wsl/wsl2 installed)
+* Linux or OSX. 
+* Windows 10 seems to be having some problems, but you can test this in WSL/WSL2
 
-To install it please go to the following github address and follow the readme instructions:
+To install the ta please go to the following github address and follow the readme instructions:
 [https://github.com/goncalovalverde/seshat](https://github.com/goncalovalverde/seshat)
 
 If you need help setting it up, feel free to reach out to me in Linkedin or by mail to goncalo.valverde@gmail.com (you can also add me in hangouts)
