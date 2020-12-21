@@ -4,7 +4,7 @@ The main focus of this tool is to help us coach teams by looking at real data an
 
 Please bear in mind that this is still work in progress and several things could be failing, wrong, crashing etc. The metrics being extracted should be correct but this still needs to be validated.
 
-It also assumes that the cards/issues are only going forward in the flow.  I.e. people are not moving back cards (if they are then probably this would be a good time to start talking with your teams to understand why this is happening)
+It also assumes that the cards/issues are only going forward in the flow.  I.e. people are not moving back cards (if they are, probably this would be a good time to start talking with your teams to understand why that is happening)
 
 
 # Installation
