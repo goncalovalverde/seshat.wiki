@@ -17,6 +17,8 @@ To be able to use the tool you will need to have:
 To install the ta please go to the following github address and follow the readme instructions:
 [https://github.com/goncalovalverde/seshat](https://github.com/goncalovalverde/seshat)
 
+Please use Master branch since develop can be broken
+
 If you need help setting it up, feel free to reach out to me in Linkedin or by mail to goncalo.valverde@gmail.com (you can also add me in hangouts)
 
 # Feedback
