@@ -14,7 +14,7 @@ To be able to use the tool you will need to have:
 * Linux or OSX. 
 * Windows 10 seems to be having some problems, but you can test this in WSL/WSL2
 
-To install the ta please go to the following github address and follow the readme instructions:
+To install the application please go to the following github address and follow the readme instructions:
 [https://github.com/goncalovalverde/seshat](https://github.com/goncalovalverde/seshat)
 
 Please use Master branch since develop can be broken
